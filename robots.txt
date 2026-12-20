@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+Disallow: /admin-old.html
+Disallow: /shop-admin.html
+Disallow: /index-old.html
+Disallow: /action.html
+
+Sitemap: https://givyrewards.com/sitemap.xml
